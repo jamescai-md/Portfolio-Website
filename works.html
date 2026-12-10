@@ -3,297 +3,305 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Works · James Cai</title>
-    <meta name="description" content="Motion graphics projects across SaaS, reels, and short-form content.">
-    <!-- Canonical link goes here once the domain is live: <link rel="canonical" href="https://DOMAIN/works.html"> -->
-    <meta property="og:title" content="Works · James Cai">
-    <meta property="og:description" content="Motion graphics projects across SaaS, reels, and short-form content.">
+    <title>Work · SaaS Ads, Reels &amp; Motion Graphics · James Cai</title>
+    <meta name="description" content="Four motion graphics projects: Brave and Gemini concept ads, a documentary opener, and a short-form announcement reel.">
+    <meta name="author" content="James Cai">
+    <meta name="theme-color" content="#0D1117">
+    <link rel="canonical" href="https://jamescai.is-a.dev/works.html">
+    <meta property="og:site_name" content="James Cai">
+    <meta property="og:title" content="Work · SaaS Ads, Reels &amp; Motion Graphics · James Cai">
+    <meta property="og:description" content="Four motion graphics projects: Brave and Gemini concept ads, a documentary opener, and a short-form announcement reel.">
     <meta property="og:type" content="website">
-    <meta property="og:image" content="assets/img/brave-saas-ad.jpg">
+    <meta property="og:url" content="https://jamescai.is-a.dev/works.html">
+    <meta property="og:image" content="https://jamescai.is-a.dev/assets/img/brave-saas-ad.jpg">
+    <meta property="og:image:alt" content="Frame from the Brave Browser concept ad, a light SaaS interface animating in.">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Work · SaaS Ads, Reels &amp; Motion Graphics · James Cai">
+    <meta name="twitter:description" content="Four motion graphics projects: concept ads, a documentary opener, and a short-form announcement reel.">
+    <meta name="twitter:image" content="https://jamescai.is-a.dev/assets/img/brave-saas-ad.jpg">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://jamescai.is-a.dev/works.html#page",
+          "url": "https://jamescai.is-a.dev/works.html",
+          "name": "Work · SaaS Ads, Reels and Motion Graphics",
+          "description": "Four motion graphics projects: Brave and Gemini concept ads, a documentary opener, and a short-form announcement reel.",
+          "isPartOf": { "@id": "https://jamescai.is-a.dev/#website" },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 4,
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "item": { "@type": "CreativeWork", "name": "Brave Browser Concept Ad", "genre": "Motion graphics", "creator": { "@id": "https://jamescai.is-a.dev/#person" } } },
+              { "@type": "ListItem", "position": 2, "item": { "@type": "CreativeWork", "name": "Gemini Concept Ad", "genre": "Motion graphics", "creator": { "@id": "https://jamescai.is-a.dev/#person" } } },
+              { "@type": "ListItem", "position": 3, "item": { "@type": "CreativeWork", "name": "History of IT", "genre": "Documentary opener", "creator": { "@id": "https://jamescai.is-a.dev/#person" } } },
+              { "@type": "ListItem", "position": 4, "item": { "@type": "CreativeWork", "name": "Modern Marketplace Announcement Reel", "genre": "Short-form reel", "creator": { "@id": "https://jamescai.is-a.dev/#person" } } }
+            ]
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://jamescai.is-a.dev/" },
+            { "@type": "ListItem", "position": 2, "name": "Work", "item": "https://jamescai.is-a.dev/works.html" }
+          ]
+        }
+      ]
+    }
+    </script>
     <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
-    <link rel="stylesheet" href="style.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <!-- Scroll reveal hides content only when JS can bring it back (.js .fade-up) -->
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
     <script>document.documentElement.classList.add('js');</script>
-    <style>
-    /* works-only card details (shared components live in style.css) */
-    /* .section's bottom padding is zeroed so the only pre-CTA gap is
-       .works-grid-page's own padding-bottom (V3 wrote it for a bare grid) */
-    .works-section { padding-bottom: 0; }
-
-    /* Cards carry no body copy, so the title needs the gap the <p> used to own */
-    .works-grid-page .work-info h3 { margin-bottom: var(--space-3); }
-
-    .work-length-badge {
-        position: absolute;
-        bottom: var(--space-2);
-        right: var(--space-2);
-        padding: 0.25rem 0.6rem;
-        border: 1px solid var(--border);
-        border-radius: var(--radius-sm);
-        background: rgba(13, 17, 23, 0.8);
-        backdrop-filter: blur(6px);
-        font-size: 0.64rem;
-        font-weight: 600;
-        letter-spacing: 0.1em;
-        font-variant-numeric: tabular-nums;
-        color: var(--text);
-    }
-    </style>
 </head>
 <body>
 
-    <header class="header" id="header">
-        <div class="container">
-            <div class="header-content">
-                <a href="index.html" class="logo">James Cai<span class="logo-dot">.</span></a>
-                <nav class="nav-menu" id="navMenu" aria-label="Main navigation">
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="works.html" class="active" aria-current="page">Works</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </nav>
-                <a href="contact.html" class="nav-cta">Start a Project</a>
-                <button class="mobile-menu-btn" id="mobileBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navMenu">
-                    <span></span><span></span><span></span>
-                </button>
-            </div>
-        </div>
-    </header>
+    <!-- Nav: morphs into the glass pill on scroll -->
+    <nav class="nav" id="siteNav" aria-label="Main navigation">
+        <span class="wordmark"><a href="/">JAMES CAI</a></span>
+        <span class="nav-links">
+            <a class="inline" href="/">Home</a>
+            <a class="inline" href="works.html"><span class="sq"></span>Works</a>
+            <a class="inline" href="contact.html">Contact</a>
+        </span>
+        <span class="socials">
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer">TikTok</a>
+        </span>
+        <button class="mobile-btn" id="mobileBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobilePanel">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile panel -->
+    <div class="mobile-panel" id="mobilePanel">
+        <a href="/"><span class="sq"></span>Home</a>
+        <a href="works.html">Works</a>
+        <a href="contact.html">Contact</a>
+    </div>
 
     <main>
-    <!-- PAGE HERO -->
-    <div class="page-hero fade-up">
-        <div class="container">
-            <p class="section-eyebrow">Portfolio</p>
-            <h1>Selected Work</h1>
-            <p>Motion graphics projects across SaaS, reels, and short-form content.</p>
-        </div>
-    </div>
-
-    <!-- WORKS GRID -->
-    <section class="section works-section">
-        <div class="container">
-            <div class="section-header fade-up">
-                <p class="section-eyebrow">Featured Work</p>
-                <h2 class="section-title">Two SaaS concept ads, a documentary opener, and a short-form reel</h2>
+        <!-- PAGE HERO -->
+        <section class="page-hero">
+            <div class="fade-up">
+                <h1>Four projects.<br>Every frame <span class="acc">built to convert.</span></h1>
+                <p>SaaS concept ads, a documentary opener, and a short-form reel. Produced start to finish.</p>
             </div>
-            <div class="works-grid-page stagger">
+        </section>
 
-                <article class="work-card fade-up">
-                    <div class="work-media">
-                        <video preload="none" poster="assets/img/brave-saas-ad.jpg" playsinline>
+        <div class="tickline" role="separator" aria-hidden="true">
+            <svg class="l" viewBox="0 0 11 11" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M5.5 0v11M0 5.5h11"/></svg>
+            <svg class="r" viewBox="0 0 11 11" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true"><path d="M5.5 0v11M0 5.5h11"/></svg>
+        </div>
+
+        <!-- WORKS GRID -->
+        <section aria-label="All work">
+            <div class="wgrid">
+                <article class="wcard c6 fade-up">
+                    <div class="vid">
+                        <video aria-label="Brave Browser Concept Ad, 22 second SaaS motion graphics ad" muted loop playsinline preload="metadata" data-length="0:22" poster="assets/img/brave-saas-ad.jpg">
                             <source src="assets/video/brave-saas-ad.mp4" type="video/mp4">
                         </video>
-                        <span class="work-tag-badge">SaaS Motion Design · Concept Ad</span>
-                        <span class="work-length-badge">0:22</span>
-                        <button class="play-btn" type="button" aria-pressed="false" aria-label="Play Brave Browser Concept Ad video">
-                            <span class="play-btn-icon icon-play"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg></span>
-                            <span class="play-btn-icon icon-pause"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="7" y="5" width="3.5" height="14" rx="1"/><rect x="13.5" y="5" width="3.5" height="14" rx="1"/></svg></span>
-                        </button>
-                    </div>
-                    <div class="work-info">
-                        <h3>Brave Browser Concept Ad</h3>
-                        <div class="work-tools">
-                            <span>After Effects</span>
-                            <span>Premiere Pro</span>
+                        <div class="vlabel" aria-hidden="true">View work</div>
+                        <div class="vctrl">
+                            <button type="button" data-vctrl="playpause" aria-label="Play Brave Browser Concept Ad video">Pause</button>
+                            <span class="time" data-vctrl="time">0:00 / 0:22</span>
+                            <button type="button" data-vctrl="mute" aria-label="Unmute">Unmute</button>
+                            <button type="button" class="fs" data-vctrl="fs" aria-label="Fullscreen">Fullscreen</button>
                         </div>
+                    </div>
+                    <div class="wmeta">
+                        <h2><span class="num">01</span> / Brave Browser Concept Ad</h2>
+                        <div class="row"><p><span class="k">Length</span><span class="t">0:22</span></p><p>2026</p></div>
+                        <div class="tools"><span>After Effects</span><span>Premiere Pro</span></div>
                     </div>
                 </article>
 
-                <article class="work-card fade-up">
-                    <div class="work-media">
-                        <video preload="none" poster="assets/img/gemini-saas-ad.jpg" playsinline>
+                <article class="wcard c5s8 fade-up">
+                    <div class="vid">
+                        <video aria-label="Gemini Concept Ad, 11 second AI product motion graphics ad" muted loop playsinline preload="metadata" data-length="0:11" poster="assets/img/gemini-saas-ad.jpg">
                             <source src="assets/video/gemini-saas-ad.mp4" type="video/mp4">
                         </video>
-                        <span class="work-tag-badge">SaaS Motion Design · Concept Ad</span>
-                        <span class="work-length-badge">0:11</span>
-                        <button class="play-btn" type="button" aria-pressed="false" aria-label="Play Gemini Concept Ad video">
-                            <span class="play-btn-icon icon-play"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg></span>
-                            <span class="play-btn-icon icon-pause"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="7" y="5" width="3.5" height="14" rx="1"/><rect x="13.5" y="5" width="3.5" height="14" rx="1"/></svg></span>
-                        </button>
-                    </div>
-                    <div class="work-info">
-                        <h3>Gemini Concept Ad</h3>
-                        <div class="work-tools">
-                            <span>After Effects</span>
-                            <span>Premiere Pro</span>
+                        <div class="vlabel" aria-hidden="true">View work</div>
+                        <div class="vctrl">
+                            <button type="button" data-vctrl="playpause" aria-label="Play Gemini Concept Ad video">Pause</button>
+                            <span class="time" data-vctrl="time">0:00 / 0:11</span>
+                            <button type="button" data-vctrl="mute" aria-label="Unmute">Unmute</button>
+                            <button type="button" class="fs" data-vctrl="fs" aria-label="Fullscreen">Fullscreen</button>
                         </div>
+                    </div>
+                    <div class="wmeta">
+                        <h2><span class="num">02</span> / Gemini Concept Ad</h2>
+                        <div class="row"><p><span class="k">Length</span><span class="t">0:11</span></p><p>2026</p></div>
+                        <div class="tools"><span>After Effects</span><span>Premiere Pro</span></div>
                     </div>
                 </article>
 
-                <article class="work-card fade-up">
-                    <div class="work-media">
-                        <video preload="none" poster="assets/img/history-of-it.jpg" playsinline>
+                <article class="wcard c5 fade-up">
+                    <div class="vid">
+                        <video aria-label="History of IT, 2 minute 30 second documentary opener" muted loop playsinline preload="metadata" data-length="2:30" poster="assets/img/history-of-it.jpg">
                             <source src="assets/video/history-of-it.mp4" type="video/mp4">
                         </video>
-                        <span class="work-tag-badge">Motion Graphics · Documentary Opener</span>
-                        <span class="work-length-badge">2:30</span>
-                        <button class="play-btn" type="button" aria-pressed="false" aria-label="Play History of IT video">
-                            <span class="play-btn-icon icon-play"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg></span>
-                            <span class="play-btn-icon icon-pause"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="7" y="5" width="3.5" height="14" rx="1"/><rect x="13.5" y="5" width="3.5" height="14" rx="1"/></svg></span>
-                        </button>
-                    </div>
-                    <div class="work-info">
-                        <h3>History of IT</h3>
-                        <div class="work-tools">
-                            <span>After Effects</span>
+                        <div class="vlabel" aria-hidden="true">View work</div>
+                        <div class="vctrl">
+                            <button type="button" data-vctrl="playpause" aria-label="Play History of IT video">Pause</button>
+                            <span class="time" data-vctrl="time">0:00 / 2:30</span>
+                            <button type="button" data-vctrl="mute" aria-label="Unmute">Unmute</button>
+                            <button type="button" class="fs" data-vctrl="fs" aria-label="Fullscreen">Fullscreen</button>
                         </div>
+                    </div>
+                    <div class="wmeta">
+                        <h2><span class="num">03</span> / History of IT</h2>
+                        <div class="row"><p><span class="k">Length</span><span class="t">2:30</span></p><p>2026</p></div>
+                        <div class="tools"><span>After Effects</span></div>
                     </div>
                 </article>
 
-                <article class="work-card fade-up">
-                    <div class="work-media">
-                        <video preload="none" poster="assets/img/new-project-reel.jpg" playsinline>
+                <article class="wcard c6s7 fade-up">
+                    <div class="vid">
+                        <video aria-label="Modern Marketplace Announcement Reel, 29 second short-form reel" muted loop playsinline preload="metadata" data-length="0:29" poster="assets/img/new-project-reel.jpg">
                             <source src="assets/video/new-project-reel.mp4" type="video/mp4">
                         </video>
-                        <span class="work-tag-badge">Motion Graphics · Short-Form Reel</span>
-                        <span class="work-length-badge">0:29</span>
-                        <button class="play-btn" type="button" aria-pressed="false" aria-label="Play Modern Marketplace Announcement Reel video">
-                            <span class="play-btn-icon icon-play"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><polygon points="8 5 19 12 8 19 8 5"/></svg></span>
-                            <span class="play-btn-icon icon-pause"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><rect x="7" y="5" width="3.5" height="14" rx="1"/><rect x="13.5" y="5" width="3.5" height="14" rx="1"/></svg></span>
-                        </button>
-                    </div>
-                    <div class="work-info">
-                        <h3>Modern Marketplace Announcement Reel</h3>
-                        <div class="work-tools">
-                            <span>After Effects</span>
+                        <div class="vlabel" aria-hidden="true">View work</div>
+                        <div class="vctrl">
+                            <button type="button" data-vctrl="playpause" aria-label="Play Modern Marketplace Announcement Reel video">Pause</button>
+                            <span class="time" data-vctrl="time">0:00 / 0:29</span>
+                            <button type="button" data-vctrl="mute" aria-label="Unmute">Unmute</button>
+                            <button type="button" class="fs" data-vctrl="fs" aria-label="Fullscreen">Fullscreen</button>
                         </div>
                     </div>
+                    <div class="wmeta">
+                        <h2><span class="num">04</span> / Modern Marketplace Announcement Reel</h2>
+                        <div class="row"><p><span class="k">Length</span><span class="t">0:29</span></p><p>2026</p></div>
+                        <div class="tools"><span>After Effects</span></div>
+                    </div>
                 </article>
-
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- CTA STRIP -->
-    <div class="works-cta-strip fade-up">
-        <div class="container">
-            <div class="works-cta-inner">
+        <!-- CTA STRIP -->
+        <div class="cta-strip fade-up">
+            <div class="cta-inner">
                 <div>
-                    <h3>Want to see something specific?</h3>
-                    <p>More work on the way. Reach out and I will send over relevant examples for your niche.</p>
+                    <h2>Want to see something specific?</h2>
+                    <p>Reach out and I will send relevant examples for your niche.</p>
                 </div>
-                <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+                <a class="btn btn-fill" href="contact.html">Get in Touch</a>
             </div>
         </div>
-    </div>
     </main>
 
-    <!-- FOOTER -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-left">
-                    <span class="footer-logo">James Cai<span class="logo-dot">.</span></span>
-                    <p>Video Editor / Motion Graphics Designer</p>
-                </div>
-                <nav class="footer-nav" aria-label="Footer navigation">
-                    <a href="index.html">Home</a>
-                    <a href="works.html">Works</a>
-                    <a href="contact.html">Contact</a>
-                </nav>
-                <div class="footer-social">
-                    <a href="https://instagram.com" aria-label="Instagram">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg>
-                    </a>
-                    <a href="https://youtube.com" aria-label="YouTube">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2.5 7a3 3 0 0 1 3-3h13a3 3 0 0 1 3 3v10a3 3 0 0 1-3 3h-13a3 3 0 0 1-3-3V7z"/><polygon points="10 9 15.5 12 10 15 10 9" fill="currentColor" stroke="none"/></svg>
-                    </a>
-                    <a href="https://tiktok.com" aria-label="TikTok">
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13.5 3.5v10.1a4.4 4.4 0 1 1-4.4-4.4"/><path d="M13.5 3.5c.4 3 2.9 5.3 6 5.6"/></svg>
-                    </a>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; 2026 James Cai. All rights reserved.</p>
-                <a href="contact.html" class="footer-cta">Start a Project →</a>
-            </div>
-        </div>
+    <footer class="mini-footer">
+        <span>JAMES CAI</span>
+        <span>© 2026 · jamescai.md</span>
+        <span>Instagram · YouTube · TikTok</span>
     </footer>
 
     <script>
-    // Header scroll state
-    const header = document.getElementById('header');
-    window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 40), { passive: true });
+    // Nav morph: past 40px scroll the bar collapses into the glass pill
+    const siteNav = document.getElementById('siteNav');
+    window.addEventListener('scroll', () => siteNav.classList.toggle('pill', window.scrollY > 40), { passive: true });
 
-    // Mobile menu: open instantly, close with a short exit before the panel drops
+    // Mobile menu
     const mobileBtn = document.getElementById('mobileBtn');
-    const navMenu   = document.getElementById('navMenu');
-    let menuClosing = false;
-
-    function openMenu() {
-        navMenu.classList.remove('closing');
-        navMenu.classList.add('active');
-        mobileBtn.classList.add('active');
-        mobileBtn.setAttribute('aria-expanded', 'true');
-    }
-
-    function closeMenu() {
-        if (!navMenu.classList.contains('active') || menuClosing) return;
-        menuClosing = true;
+    const mobilePanel = document.getElementById('mobilePanel');
+    mobileBtn.addEventListener('click', () => {
+        const open = mobilePanel.classList.toggle('active');
+        mobileBtn.classList.toggle('active', open);
+        mobileBtn.setAttribute('aria-expanded', String(open));
+    });
+    mobilePanel.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+        mobilePanel.classList.remove('active');
         mobileBtn.classList.remove('active');
         mobileBtn.setAttribute('aria-expanded', 'false');
-        navMenu.classList.add('closing');
-        setTimeout(() => {
-            navMenu.classList.remove('active', 'closing');
-            menuClosing = false;
-        }, 160); // --dur-exit: keep in sync with the nav-close keyframe
+    }));
+
+    // Fade-up reveals (skipped under reduced motion)
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!reduceMotion) {
+        const obs = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+        }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+        document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+    } else {
+        document.querySelectorAll('.fade-up').forEach(el => el.classList.add('visible'));
     }
 
-    mobileBtn.addEventListener('click', () => {
-        if (menuClosing) return;
-        navMenu.classList.contains('active') ? closeMenu() : openMenu();
-    });
-    navMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
-    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeMenu(); });
+    // Videos: muted loops that autoplay in view (like the reference). Hovering
+    // shows minimal controls (Pause, time, Unmute, Fullscreen); the cursor
+    // becomes a "View work" tag; clicking opens fullscreen with audio.
+    const fmt = (s) => Math.floor(s / 60) + ':' + String(Math.floor(s % 60)).padStart(2, '0');
+    document.querySelectorAll('.wgrid .wcard').forEach((card) => {
+        const media = card.querySelector('.vid');
+        const video = media.querySelector('video');
+        const label = media.querySelector('.vlabel');
+        const pp = media.querySelector('[data-vctrl="playpause"]');
+        const muteBtn = media.querySelector('[data-vctrl="mute"]');
+        const time = media.querySelector('[data-vctrl="time"]');
+        const total = video.dataset.length || '';
+        const shortTitle = card.querySelector('h2').textContent.replace(/^\d+\s*\/\s*/, '');
 
-    // Scroll reveal (no video autoplay: works videos stay paused until played)
-    const obs = new IntersectionObserver((entries) => {
-        entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
-    document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
-    setTimeout(() => {
-        document.querySelectorAll('.fade-up').forEach(el => {
-            if (el.getBoundingClientRect().top < window.innerHeight - 40) el.classList.add('visible');
-        });
-    }, 80);
-
-    // Works videos: the play button toggles playback, one at a time.
-    // While a video plays, its badges and the button hide (keyboard focus
-    // brings the button back so keyboard users keep a visible control).
-    document.querySelectorAll('.works-grid-page .work-media').forEach((media) => {
-        const video  = media.querySelector('video');
-        const btn    = media.querySelector('.play-btn');
-        const card   = media.closest('.work-card');
-        const title  = card.querySelector('h3').textContent;
-        const setPlaying = (playing) => {
-            btn.classList.toggle('playing', playing);
-            btn.setAttribute('aria-pressed', String(playing));
-            btn.setAttribute('aria-label', (playing ? 'Pause ' : 'Play ') + title + ' video');
-            card.classList.toggle('is-playing', playing);
+        const setLabel = () => {
+            const playing = !video.paused;
+            pp.textContent = playing ? 'Pause' : 'Play';
+            pp.setAttribute('aria-label', (playing ? 'Pause ' : 'Play ') + shortTitle + ' video');
+            muteBtn.textContent = video.muted ? 'Unmute' : 'Mute';
+            muteBtn.setAttribute('aria-label', (video.muted ? 'Unmute ' : 'Mute ') + shortTitle + ' video');
         };
-        btn.addEventListener('click', () => {
-            if (video.paused) {
-                document.querySelectorAll('.works-grid-page video').forEach((v) => {
-                    if (v !== video) {
-                        v.pause();
-                        v.closest('.work-media').classList.remove('video-loading'); // paused while still buffering: never reaches 'playing'
-                    }
-                });
-                media.classList.add('video-loading');
-                video.play().catch(() => media.classList.remove('video-loading'));
-            } else {
-                media.classList.remove('video-loading'); // second click while still buffering
-                video.pause();
-            }
+
+        video.addEventListener('playing', setLabel);
+        video.addEventListener('pause', setLabel);
+        video.addEventListener('volumechange', setLabel);
+
+        pp.addEventListener('click', () => video.paused ? video.play().catch(() => {}) : video.pause());
+        muteBtn.addEventListener('click', () => { video.muted = !video.muted; });
+
+        media.querySelector('[data-vctrl="fs"]').addEventListener('click', () => {
+            if (document.fullscreenElement) document.exitFullscreen();
+            else if (media.requestFullscreen) media.requestFullscreen();
+            else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
         });
-        video.addEventListener('playing', () => { media.classList.remove('video-loading'); setPlaying(true); });
-        video.addEventListener('pause',  () => { media.classList.remove('video-loading'); setPlaying(false); });
-        video.addEventListener('ended',  () => setPlaying(false));
+
+        // Click the video: fullscreen with audio (the user's viewing mode)
+        video.addEventListener('click', () => {
+            if (document.fullscreenElement) {
+                video.paused ? video.play().catch(() => {}) : video.pause();
+                return;
+            }
+            video.muted = false;
+            video.play().catch(() => {});
+            if (media.requestFullscreen) media.requestFullscreen();
+            else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
+        });
+
+        // Leaving fullscreen returns the video to its muted loop state
+        document.addEventListener('fullscreenchange', () => {
+            if (!document.fullscreenElement && !video.muted) video.muted = true;
+        });
+
+        // Cursor-following label
+        media.addEventListener('mousemove', (e) => {
+            const r = media.getBoundingClientRect();
+            label.style.left = (e.clientX - r.left) + 'px';
+            label.style.top = (e.clientY - r.top) + 'px';
+        });
+
+        if (total) time.textContent = '0:00 / ' + total;
+        video.addEventListener('timeupdate', () => { time.textContent = fmt(video.currentTime) + ' / ' + total; });
+
+        // Autoplay in view, pause off-screen (never under reduced motion)
+        const inView = new IntersectionObserver((entries) => {
+            entries.forEach((e) => {
+                if (e.isIntersecting) video.play().catch(() => {});
+                else if (!video.paused) video.pause();
+            });
+        }, { threshold: 0.25 });
+        if (!reduceMotion) inView.observe(media);
     });
     </script>
 </body>
