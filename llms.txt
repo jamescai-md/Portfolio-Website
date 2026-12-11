@@ -1,0 +1,23 @@
+# James Cai
+
+> Video editor and motion graphics designer. SaaS animations, viral reels, and talking-head short-form content for creators and brands.
+
+## Services
+- SaaS motion graphics: concept ads and product animations for software companies
+- Viral reels: vertical short-form edits for social feeds
+- Talking-head short-form: long recordings cut down into social clips
+
+## Pages
+- Home: https://jamescai.is-a.dev/
+- Work: https://jamescai.is-a.dev/works.html
+- Contact: https://jamescai.is-a.dev/contact.html
+
+## Selected work
+- Brave Browser Concept Ad, 22 seconds, 2026, After Effects and Premiere Pro: https://jamescai.is-a.dev/works.html#brave-saas-ad
+- Gemini Concept Ad, 11 seconds, 2026, After Effects and Premiere Pro: https://jamescai.is-a.dev/works.html#gemini-saas-ad
+- History of IT, 2 minutes 30 seconds, 2026, After Effects: https://jamescai.is-a.dev/works.html#history-of-it
+- Modern Marketplace Announcement Reel, 29 seconds, 2026, After Effects: https://jamescai.is-a.dev/works.html#modern-marketplace-reel
+
+## Contact
+- Email: clivejames.motion@gmail.com
+- Book a 30 minute discovery call: https://cal.com/jamescai/30min
