@@ -136,7 +136,7 @@
                         <button class="btn btn-fill" type="submit" id="submitBtn">Send Message</button>
                         <div class="form-success" id="formSuccess">Message sent. I will reply within 7 hours.</div>
                         <a class="btn btn-ghost" href="https://cal.com/jamescai/30min" target="_blank" rel="noopener noreferrer">Prefer to talk first? Book a Discovery Call</a>
-                        <p class="form-alt">Or email <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=clivejames.motion@gmail.com&amp;su=Project%20enquiry" target="_blank" rel="noopener noreferrer">clivejames.motion@gmail.com</a></p>
+                        <p class="form-alt">Or email <a href="mailto:clivejames.motion@gmail.com" id="emailLink">clivejames.motion@gmail.com</a></p>
                     </div>
                 </form>
             </div>
@@ -208,6 +208,14 @@
         });
     });
     nameInput.addEventListener('input', refreshProgress);
+
+    // Email link: Gmail compose on pointer devices (always reachable), native mail app on touch
+    const emailLink = document.getElementById('emailLink');
+    if (emailLink && window.matchMedia('(hover: hover)').matches) {
+        emailLink.href = 'https://mail.google.com/mail/?view=cm&fs=1&to=clivejames.motion@gmail.com&su=Project%20enquiry';
+        emailLink.target = '_blank';
+        emailLink.rel = 'noopener noreferrer';
+    }
 
     // Web3Forms submit with loading / success states
     const submitBtn = document.getElementById('submitBtn');
