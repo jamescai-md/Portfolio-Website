@@ -105,7 +105,7 @@
                 <article class="wcard c6 fade-up">
                     <div class="vid">
                         <video aria-label="Brave Browser Concept Ad, 22 second SaaS motion graphics ad" muted loop playsinline preload="metadata" data-length="0:22" poster="assets/img/brave-saas-ad.jpg">
-                            <source src="assets/video/brave-saas-ad.mp4" type="video/mp4">
+                            <source src="assets/video/brave-saas-ad-loop.mp4" type="video/mp4">
                         </video>
                         <div class="vlabel" aria-hidden="true">View work</div>
                         <div class="vctrl">
@@ -125,7 +125,7 @@
                 <article class="wcard c5s8 fade-up">
                     <div class="vid">
                         <video aria-label="Gemini Concept Ad, 11 second AI product motion graphics ad" muted loop playsinline preload="metadata" data-length="0:11" poster="assets/img/gemini-saas-ad.jpg">
-                            <source src="assets/video/gemini-saas-ad.mp4" type="video/mp4">
+                            <source src="assets/video/gemini-saas-ad-loop.mp4" type="video/mp4">
                         </video>
                         <div class="vlabel" aria-hidden="true">View work</div>
                         <div class="vctrl">
@@ -145,7 +145,7 @@
                 <article class="wcard c5 fade-up">
                     <div class="vid">
                         <video aria-label="History of IT, 2 minute 30 second documentary opener" muted loop playsinline preload="metadata" data-length="2:30" poster="assets/img/history-of-it.jpg">
-                            <source src="assets/video/history-of-it.mp4" type="video/mp4">
+                            <source src="assets/video/history-of-it-loop.mp4" type="video/mp4">
                         </video>
                         <div class="vlabel" aria-hidden="true">View work</div>
                         <div class="vctrl">
@@ -165,7 +165,7 @@
                 <article class="wcard c6s7 fade-up">
                     <div class="vid">
                         <video aria-label="Modern Marketplace Announcement Reel, 29 second short-form reel" muted loop playsinline preload="metadata" data-length="0:29" poster="assets/img/new-project-reel.jpg">
-                            <source src="assets/video/new-project-reel.mp4" type="video/mp4">
+                            <source src="assets/video/new-project-reel-loop.mp4" type="video/mp4">
                         </video>
                         <div class="vlabel" aria-hidden="true">View work</div>
                         <div class="vctrl">
@@ -265,9 +265,20 @@
         pp.addEventListener('click', () => video.paused ? video.play().catch(() => {}) : video.pause());
         muteBtn.addEventListener('click', () => { video.muted = !video.muted; });
 
+        // Grid plays a 720p loop; the HD file loads only when the clip is opened
+        const loadHD = () => {
+            if (video.dataset.hd) return;
+            video.dataset.hd = '1';
+            const source = video.querySelector('source');
+            source.src = source.getAttribute('src').replace('-loop.mp4', '.mp4');
+            video.load();
+        };
+
         media.querySelector('[data-vctrl="fs"]').addEventListener('click', () => {
-            if (document.fullscreenElement) document.exitFullscreen();
-            else if (media.requestFullscreen) media.requestFullscreen();
+            if (document.fullscreenElement) { document.exitFullscreen(); return; }
+            loadHD();
+            video.play().catch(() => {});
+            if (media.requestFullscreen) media.requestFullscreen();
             else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
         });
 
@@ -277,6 +288,7 @@
                 video.paused ? video.play().catch(() => {}) : video.pause();
                 return;
             }
+            loadHD();
             video.muted = false;
             video.play().catch(() => {});
             if (media.requestFullscreen) media.requestFullscreen();
