@@ -8,15 +8,15 @@
 - Talking-head short-form: long recordings cut down into social clips
 
 ## Pages
-- Home: https://jamescai.is-a.dev/
-- Work: https://jamescai.is-a.dev/works.html
-- Contact: https://jamescai.is-a.dev/contact.html
+- Home: https://caisenit.is-a.dev/
+- Work: https://caisenit.is-a.dev/works.html
+- Contact: https://caisenit.is-a.dev/contact.html
 
 ## Selected work
-- Brave Browser Concept Ad, 22 seconds, 2026, After Effects and Premiere Pro: https://jamescai.is-a.dev/works.html#brave-saas-ad
-- Gemini Concept Ad, 11 seconds, 2026, After Effects and Premiere Pro: https://jamescai.is-a.dev/works.html#gemini-saas-ad
-- History of IT, 2 minutes 30 seconds, 2026, After Effects: https://jamescai.is-a.dev/works.html#history-of-it
-- Modern Marketplace Announcement Reel, 29 seconds, 2026, After Effects: https://jamescai.is-a.dev/works.html#modern-marketplace-reel
+- Brave Browser Concept Ad, 22 seconds, 2026, After Effects and Premiere Pro: https://caisenit.is-a.dev/works.html#brave-saas-ad
+- Gemini Concept Ad, 11 seconds, 2026, After Effects and Premiere Pro: https://caisenit.is-a.dev/works.html#gemini-saas-ad
+- History of IT, 2 minutes 30 seconds, 2026, After Effects: https://caisenit.is-a.dev/works.html#history-of-it
+- Modern Marketplace Announcement Reel, 29 seconds, 2026, After Effects: https://caisenit.is-a.dev/works.html#modern-marketplace-reel
 
 ## Contact
 - Email: clivejames.motion@gmail.com
